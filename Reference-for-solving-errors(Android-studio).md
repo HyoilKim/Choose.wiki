@@ -1,2 +1,9 @@
 ### AutoScrollViewPager
 https://gdtbgl93.tistory.com/3
+
+### spinner 
+arrayAdapter = new ArrayAdapter(context, android.R.layout.simple_spinner_item, items);
+
+second parameter is android.R...(not R.layout...)
+
+### ViewPager can not show relative layout item
