@@ -7,3 +7,6 @@ arrayAdapter = new ArrayAdapter(context, android.R.layout.simple_spinner_item, i
 second parameter is android.R...(not R.layout...)
 
 ### ViewPager can not show relative layout item
+
+### Fragment back button listener
+https://stackoverflow.com/questions/7992216/android-fragment-handle-back-button-press
