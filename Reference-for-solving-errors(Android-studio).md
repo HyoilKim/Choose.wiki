@@ -8,5 +8,9 @@ second parameter is android.R...(not R.layout...)
 
 ### ViewPager can not show relative layout item
 
+
 ### Fragment back button listener
 https://stackoverflow.com/questions/7992216/android-fragment-handle-back-button-press
+
+### Recycler view item clicked event
+https://recipes4dev.tistory.com/168
