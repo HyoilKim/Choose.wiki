@@ -14,3 +14,11 @@ https://stackoverflow.com/questions/7992216/android-fragment-handle-back-button-
 
 ### Recycler view item clicked event
 https://recipes4dev.tistory.com/168
+
+### EditText auto focus
+editText.setFocusable(true);
+
+editText.requestFocus();
+
+### ArrayAdapter
+https://webnautes.tistory.com/1190
