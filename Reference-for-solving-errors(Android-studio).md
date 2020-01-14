@@ -27,3 +27,4 @@ https://emflant.tistory.com/164
 https://webnautes.tistory.com/1190
 
 ### Fragment Actionbar title
+https://steemit.com/kr-dev/@wonnieyoon/fragment-actionbar
